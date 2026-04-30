@@ -1,0 +1,29 @@
+[
+    {
+    "id": "1",
+    "name": "pencil",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5Tc633pl3zf6kGcwcAMlWBg6Y73ayTBWYQ&s",
+    "price": "5"
+    },
+
+    {
+    "id": "2",
+    "name": "pen",
+    "imageUrl": "https://img.freepik.com/premium-vector/pen-clipart-vector-art-illustration_761413-27114.jpg?semt=ais_hybrid&w=740&q=80",
+    "price": "10"
+    },
+
+    {
+    "id": "3",
+    "name": "headphone",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTndMcJW71HLgi9ntgoterJiJJjLxbtOVVpyA&s",
+    "price": "999"
+    },
+
+    {
+    "id": "4",
+    "name": "iphone 15",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSOtLvLwrxOayNhpPT5B5Y1yTf405wbbCQiw&s",
+    "price": "76899"
+    }
+]
